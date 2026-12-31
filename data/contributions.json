@@ -3,10 +3,10 @@
   "username": "AbhishekAdvaniExpound",
   "name": "Abhishek Advani",
   "profile_url": "https://github.com/AbhishekAdvaniExpound",
-  "generated_at": "2026-12-30T10:39:48+00:00",
+  "generated_at": "2026-12-31T10:45:54+00:00",
   "period": {
-    "from": "2025-12-31",
-    "to": "2026-12-30"
+    "from": "2026-01-01",
+    "to": "2026-12-31"
   },
   "summary": {
     "total": 13,
@@ -20,10 +20,6 @@
     "public_repositories": 1
   },
   "months": [
-    {
-      "month": "2025-12",
-      "count": 0
-    },
     {
       "month": "2026-01",
       "count": 8
@@ -74,11 +70,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-31",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2026-01-01",
       "level": 0,
@@ -1896,6 +1887,11 @@
     },
     {
       "date": "2026-12-30",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
       "level": 0,
       "count": 0
     }
